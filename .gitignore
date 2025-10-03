@@ -1,0 +1,47 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+
+# Packages
+packages/
+*.nupkg
+*.snupkg
+
+# Visual Studio files
+.vs/
+*.suo
+*.user
+*.userprefs
+*.log
+*.ncb
+*.pdb
+*.pidb
+*.sbr
+*.tlb
+*.tlh
+*.tmp
+*.vspscc
+*.vssscc
+*.vsp
+*.vsw
+*.bak
+*.resharper
+*.dotSettings
+*.cache
+
+# Rider files
+.idea/
+
+# F# specific
+*.fsi
+*.fsproj.user
+
+# Editor-specific files
+*~
+*.swp
+*.swo
+
+# Other common files
+Thumbs.db
+Desktop.ini
+.DS_Store
